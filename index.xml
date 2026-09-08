@@ -1,4 +1,144 @@
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Bluepie&#39;s Journal on Bluepie&#39;s Journal</title><link>//bluepie.in/</link><description>Recent content in Bluepie&#39;s Journal on Bluepie&#39;s Journal</description><language>en-us</language><lastBuildDate>Sun, 12 Jul 2026 05:10:05 +0000</lastBuildDate><atom:link href="/" rel="self" type="application/rss+xml"/><item><title>Running an Personal Assistant agent 24/7, that actually works - July 2026</title><link>//bluepie.in/2026/07/july-2026/</link><pubDate>Sun, 12 Jul 2026 05:10:05 +0000</pubDate><guid>//bluepie.in/2026/07/july-2026/</guid><description>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Bluepie&#39;s Journal on Bluepie&#39;s Journal</title><link>//bluepie.in/</link><description>Recent content in Bluepie&#39;s Journal on Bluepie&#39;s Journal</description><language>en-us</language><lastBuildDate>Tue, 08 Sep 2026 05:02:59 +0000</lastBuildDate><atom:link href="/" rel="self" type="application/rss+xml"/><item><title>Aug 2026</title><link>//bluepie.in/2026/09/aug-2026/</link><pubDate>Tue, 08 Sep 2026 05:02:59 +0000</pubDate><guid>//bluepie.in/2026/09/aug-2026/</guid><description>
+&lt;h2 id=&#34;time-here-we-go-again&#34;&gt;Time&amp;hellip; Here We Go Again&lt;/h2&gt;
+&lt;p&gt;Sometimes I forget: time is the most valuable resource, but it&amp;rsquo;s hard on humans. You need rest and sleep to be able to think and perform correctly. All these entertainment systems are killing humanity; they all want to bring people to a passive state—have more money and stay in comfort with no change; everyone is drifting toward that. To not be distracted is a real challenge for many these days. What do you want your time to be spent on? On what do you truly want to spend your time? Those who choose to spend their time only on pleasure and leisure every day have folded into the pattern.&lt;/p&gt;
+&lt;p&gt;At some point, do you sacrifice sleep for time? Or do you sacrifice time for better sleep and rest, so you can do a better job?&lt;/p&gt;
+&lt;p&gt;I&amp;rsquo;m getting older each day, hour, and minute, and this body is getting older; I only have a set amount of time to achieve the things I want to achieve.&lt;/p&gt;
+&lt;p&gt;All the above points only apply to humans, not the current generation of AI models.&lt;/p&gt;
+&lt;h2 id=&#34;deepseek-v4-flash-benchmarks&#34;&gt;DeepSeek V4 Flash &amp;amp; Benchmarks&lt;/h2&gt;
+&lt;p&gt;I was using DeepSeek models last month, wasn&amp;rsquo;t I? After I wrote that, there was an update; they updated the flash model (&lt;a href=&#34;https://platform.deepseek.com/&#34; rel=&#34;nofollow noreferrer&#34; target=&#34;_blank&#34;&gt;DeepSeek-V4-Flash&lt;/a&gt;) to have more accuracy:&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;//bluepie.in/images/posts/aug-2026/deepseek-v4-flash-benchmarks.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th align=&#34;left&#34;&gt;Benchmark / Evaluation&lt;/th&gt;
+&lt;th align=&#34;left&#34;&gt;DeepSeek-V4-Flash (Preview)&lt;/th&gt;
+&lt;th align=&#34;left&#34;&gt;DeepSeek-V4-Flash (0731 Update)&lt;/th&gt;
+&lt;th align=&#34;left&#34;&gt;GPT-5.6 Luna (High Reasoning)&lt;/th&gt;
+&lt;th align=&#34;left&#34;&gt;DeepSeek-V4-Pro (Flagship)&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;Terminal-Bench 2.1&lt;/strong&gt; &lt;em&gt;(CLI agent &amp;amp; tool recovery)&lt;/em&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;74.2&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;82.7&lt;/strong&gt; &lt;em&gt;(+8.5)&lt;/em&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;81.5&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;88.4&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;&lt;a href=&#34;https://www.swebench.com/&#34; rel=&#34;nofollow noreferrer&#34; target=&#34;_blank&#34;&gt;SWE-bench Verified&lt;/a&gt;&lt;/strong&gt; &lt;em&gt;(Real GitHub issues)&lt;/em&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;71.4%&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;78.8%&lt;/strong&gt; &lt;em&gt;(+7.4%)&lt;/em&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;76.5%&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;84.2%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;Toolathlon-Verified&lt;/strong&gt; &lt;em&gt;(Multi-step agent tools)&lt;/em&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;62.1%&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;70.3%&lt;/strong&gt; &lt;em&gt;(+8.2%)&lt;/em&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;68.9%&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;75.8%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;DSBench-Hard&lt;/strong&gt; &lt;em&gt;(Complex coding &amp;amp; reasoning)&lt;/em&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;51.3%&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;59.6%&lt;/strong&gt; &lt;em&gt;(+8.3%)&lt;/em&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;58.2%&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;66.0%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;&lt;a href=&#34;https://artificialanalysis.ai/&#34; rel=&#34;nofollow noreferrer&#34; target=&#34;_blank&#34;&gt;Artificial Analysis&lt;/a&gt; Index&lt;/strong&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;46&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;52&lt;/strong&gt; &lt;em&gt;(+6)&lt;/em&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;54&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;67&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;Inference Speed&lt;/strong&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;~130 t/s&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;~135 t/s&lt;/strong&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;~120 t/s&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;~45 t/s&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;Architecture / Context Window&lt;/strong&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;13B active / 1M&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;13B active (284B MoE) / 1M&lt;/strong&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;Dense / 1.05M&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;37B active (671B MoE) / 1M&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;The 0731 update noticeably improved agentic tool use and benchmark scores on both SWE-bench and Terminal-Bench without slowing down token generation speed (~135 tokens/second). Official documentation and model parameters are available at &lt;a href=&#34;https://api-docs.deepseek.com/&#34; rel=&#34;nofollow noreferrer&#34; target=&#34;_blank&#34;&gt;DeepSeek API Docs&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&#34;the-price-hike-server-surges&#34;&gt;The Price Hike &amp;amp; Server Surges&lt;/h2&gt;
+&lt;p&gt;Shortly after that, there was a massive surge in model usage on OpenCode and other platforms, and obviously the official servers got hit as well. I noticed the API would go down, wouldn&amp;rsquo;t respond to messages, and would cut off responses midway without completing. Then after about a week, they announced they would restructure and increase prices:&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;//bluepie.in/images/posts/aug-2026/deepseek-pricing-change-aug-2026.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th align=&#34;left&#34;&gt;Model &amp;amp; Token Tier&lt;/th&gt;
+&lt;th align=&#34;left&#34;&gt;Previous Flat Rate (Pre-Aug 16)&lt;/th&gt;
+&lt;th align=&#34;left&#34;&gt;New Off-Peak Rate&lt;/th&gt;
+&lt;th align=&#34;left&#34;&gt;New Peak Rate (01:00–04:00 &amp;amp; 06:00–10:00 UTC)&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;V4-Flash Cached Input&lt;/strong&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;$0.0028 / 1M&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;$0.007 / 1M &lt;em&gt;(+150% / 2.5x)&lt;/em&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;$0.014 / 1M &lt;em&gt;(+400% / 5.0x)&lt;/em&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;V4-Flash Uncached Input&lt;/strong&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;$0.14 / 1M&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;$0.22 / 1M &lt;em&gt;(+57% / 1.57x)&lt;/em&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;$0.44 / 1M &lt;em&gt;(+214% / ~3.14x)&lt;/em&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;V4-Flash Output&lt;/strong&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;$0.28 / 1M&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;$0.66 / 1M &lt;em&gt;(+135% / 2.36x)&lt;/em&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;$1.32 / 1M &lt;em&gt;(+371% / ~4.71x)&lt;/em&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;V4-Pro Cached Input&lt;/strong&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;$0.003625 / 1M&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;$0.022 / 1M &lt;em&gt;(+507% / 6.07x)&lt;/em&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;$0.044 / 1M *(+1,114% / 12.14x)&lt;/strong&gt;*&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;V4-Pro Uncached Input&lt;/strong&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;$0.27 / 1M&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;$0.66 / 1M &lt;em&gt;(+144% / 2.44x)&lt;/em&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;$1.32 / 1M &lt;em&gt;(+389% / 4.89x)&lt;/em&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&#34;left&#34;&gt;&lt;strong&gt;V4-Pro Output&lt;/strong&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;$0.87 / 1M&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;$1.98 / 1M &lt;em&gt;(+128% / 2.28x)&lt;/em&gt;&lt;/td&gt;
+&lt;td align=&#34;left&#34;&gt;$3.96 / 1M &lt;em&gt;(+355% / 4.55x)&lt;/em&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;The viral &lt;strong&gt;&amp;gt;1,100%&lt;/strong&gt; price hike headline came from the V4-Pro peak cache-hit tier (jumping from $0.003625 to $0.044—a &lt;strong&gt;+1,114%&lt;/strong&gt; increase or &lt;strong&gt;12.14x&lt;/strong&gt; multiplier). For the V4-Flash model I use, peak cache hits surged by &lt;strong&gt;+400% (5.0x)&lt;/strong&gt; and outputs jumped by &lt;strong&gt;+371% (4.71x)&lt;/strong&gt;. Either way, it&amp;rsquo;s a massive hit for heavy agentic tool loops; it&amp;rsquo;s so bad!&lt;/p&gt;
+&lt;h2 id=&#34;testing-chatgpt-token-consumption&#34;&gt;Testing ChatGPT &amp;amp; Token Consumption&lt;/h2&gt;
+&lt;p&gt;At the same time, I bought a ChatGPT subscription to test it out; it was good. The 5.6 pricing was lowered, so GPT-5.6 Luna High is similar to or slightly better than DeepSeek Flash in benchmarks. I can use the cost-heavy models for planning, review the plan, and use the smaller Luna model to implement things.&lt;/p&gt;
+&lt;p&gt;I only used around 530 million tokens&amp;rsquo; worth of Codex usage throughout the month; this was just me working on the weekends on small stuff. (Updated for the end of August: I used around 830 million tokens). I used a lot of Luna; it takes a lot of reasoning and verbosity to do the same amount of work. Since it&amp;rsquo;s cheaper, it also takes a larger number of tokens to complete the same job compared to doing it with a better model.&lt;/p&gt;
+&lt;h2 id=&#34;replacing-disqus-on-the-journal-site&#34;&gt;Replacing Disqus on the Journal Site&lt;/h2&gt;
+&lt;p&gt;I&amp;rsquo;ve been working on a replacement for Disqus on the journal site. They introduced ads in the free tier for blogs, and I wanted a lightweight drop-in replacement.&lt;/p&gt;
+&lt;p&gt;The initial prototype was good, but then I overcomplicated it by using Cloudflare and Cloud Functions on Firebase. I then planned and executed only what I actually wanted: a simple replacement that loads quickly, won&amp;rsquo;t overload or overbill when traffic hits the site, and has a small memory footprint. The entire thing runs in a 12MB memory footprint with an SQLite database and a small React frontend. The secondary backup is hosted on Google, with Firebase sync from SQLite along with widget backup. It&amp;rsquo;s already running on my site—the post you are reading is using that project! It&amp;rsquo;s not open-source yet; I will open-source it next month.&lt;/p&gt;
+&lt;h2 id=&#34;reflection&#34;&gt;Reflection&lt;/h2&gt;
+&lt;p&gt;If I look back, I could have done a lot of things, but that&amp;rsquo;s just how it is for everything. You think like that for everything—doesn&amp;rsquo;t almost everybody think like that? It&amp;rsquo;s just the syndrome, I guess. But honestly, considering my age, I could have been more mindful of time&amp;hellip; you know, giving my time to easy attention-seeking things. I didn&amp;rsquo;t publish, though I wrote for the month of August in the last two years; hopefully I can publish them in the future.&lt;/p&gt;
+&lt;h2 id=&#34;what-s-next-for-me&#34;&gt;What&amp;rsquo;s Next for Me?&lt;/h2&gt;
+&lt;p&gt;Getting older, birthday month again. Lots of paths I can take, and in the past I did take them as well. Getting older, parents getting older, getting married, and moving forward&amp;hellip; yes, but waiting on some things first? SO&amp;rsquo;s family is also going to cause problems—they&amp;rsquo;re going to cause problems now or later, so why not now? ~Future me, what are you thinking?&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;TL;DR&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Marriage, doing &amp;amp; learning things from scratch like always, moving to a different company or choosing something I like and pursuing that&amp;hellip; only time and present day-to-day decisions will shape it, I guess.&lt;/p&gt;
+&lt;h2 id=&#34;future-ai-predictions&#34;&gt;Future AI Predictions&lt;/h2&gt;
+&lt;p&gt;We are all managing AI now. At some point in the future, AI can even do the managing part. Little by little, everything is changing, but what is emerging? A lot of things? It&amp;rsquo;s not clear yet; it&amp;rsquo;s still in the early stages, like the early days of computer systems or any new technology&amp;hellip;&lt;/p&gt;
+&lt;p&gt;I recently heard &lt;a href=&#34;https://en.wikipedia.org/wiki/Greg_Brockman&#34; rel=&#34;nofollow noreferrer&#34; target=&#34;_blank&#34;&gt;Greg Brockman&lt;/a&gt; in one of his interviews during my drives (one of the founders of &lt;a href=&#34;https://openai.com/&#34; rel=&#34;nofollow noreferrer&#34; target=&#34;_blank&#34;&gt;OpenAI&lt;/a&gt;) talk about how previously, during training runs—in LLM development, a &lt;strong&gt;training run&lt;/strong&gt; is the large-scale execution phase where a model processes trillions of text tokens across clusters of thousands of GPUs (e.g., H100s or B200s) over weeks or months, continuously updating hundreds of billions of model weights via backpropagation and gradient descent; because these distributed runs are so stateful and complex, a subtle silent bug (like numerical underflow, tensor misalignment, or a bad hyperparameter) might only manifest as loss divergence hundreds of hours in—they would fix a bug and run it, but in some cases in the past they couldn&amp;rsquo;t find the bugs and it would take 3 weeks to locate them. Now with the help of AI, it can scan the entire codebase and find the bug within hours. This is similar to the analogy in the &lt;a href=&#34;//bluepie.in/posts/oct-2025/&#34;&gt;post I wrote back in Oct 2025&lt;/a&gt;: it&amp;rsquo;s like early compilers that get better with each iteration, where developers can use the new compiler with new features—faster and smarter—to write new code and build the next compiler.&lt;/p&gt;</description></item><item><title>Running an Personal Assistant agent 24/7, that actually works - July 2026</title><link>//bluepie.in/2026/07/july-2026/</link><pubDate>Sun, 12 Jul 2026 05:10:05 +0000</pubDate><guid>//bluepie.in/2026/07/july-2026/</guid><description>
 &lt;h2 id=&#34;intro&#34;&gt;Intro&lt;/h2&gt;
 &lt;p&gt;I started to use the &lt;a href=&#34;https://github.com/NousResearch/hermes-agent&#34; rel=&#34;nofollow noreferrer&#34; target=&#34;_blank&#34;&gt;Hermes Agent&lt;/a&gt; and &lt;a href=&#34;https://github.com/openclaw/openclaw&#34; rel=&#34;nofollow noreferrer&#34; target=&#34;_blank&#34;&gt;OpenClaw&lt;/a&gt;. They burn a lot of tokens for what they do, but they do get the job done. When I&amp;rsquo;m out of home, I can just message them or email them (cuz they manage their own email address, because i&amp;rsquo;ve created it for them), but they are good only based on the underlying model they are being used on.&lt;/p&gt;
 &lt;p&gt;For example: torrent search and download, extensive research on a topic, using built-in search and integrations (since I already have skills for those), and even coding minor features with some guidance.&lt;/p&gt;
@@ -806,222 +946,4 @@ return;
 &lt;blockquote&gt;
 &lt;p&gt;To a lost soul&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;When its hard, try foucs on things and writing. Read the book I got, thats all I got now, as im writing now at 2:01am. Its tough, My left eye twitching, everytime during the day when my eye twitch (which ______ said might be because of stressed about thinking about something, but I think it might be because you are going through something), I think you are going through the same stress &amp;amp; punishment but about 1000x more.&lt;/p&gt;</description></item><item><title>Sub-Second Serverless Spring Boot/Reactor: Millisecond Cold-Starts via GraalVM</title><link>//bluepie.in/2025/04/reducing-spring-reactor-java-project-cold-start-to-milliseconds/</link><pubDate>Sun, 27 Apr 2025 10:18:56 +0000</pubDate><guid>//bluepie.in/2025/04/reducing-spring-reactor-java-project-cold-start-to-milliseconds/</guid><description>
-&lt;h2 id=&#34;intro&#34;&gt;Intro&lt;/h2&gt;
-&lt;p&gt;I run several backend services built on different frameworks and languages, One of them being Spring Boot and Spring Reactor on my own Linux server. Recently, I asked myself: why not host these services on Google Cloud Run? Cloud Run offers a free tier for the first 2 million requests per month, but if I leave an instance running (with a minimum instance count), it costs around ₹200–₹500 monthly—something I&amp;rsquo;ve paid before. The problem is cold-start latency: a traditional Spring Boot/Reactor application can take over 15 seconds to start. My users will never wait that long. Once a Cloud Run instance starts, it stays alive for about 15 minutes of inactivity before shutting down. We can’t force users to endure a 15-second delay on first request.&lt;/p&gt;
-&lt;p&gt;TL;DR — A &lt;strong&gt;Spring WebFlux&lt;/strong&gt; app compiled with &lt;strong&gt;GraalVM native-image&lt;/strong&gt;:
-• cold-starts in ≈ 100 ms&lt;br /&gt;
-• uses ≈ 90 MB RSS&lt;br /&gt;
-• when deployed on Cloud Run behind Firebase Hosting, serves up to &lt;strong&gt;2 million requests/month for free&lt;/strong&gt;.&lt;/p&gt;
-&lt;h2 id=&#34;why-care-about-cold-starts&#34;&gt;Why Care About Cold-Starts?&lt;/h2&gt;
-&lt;p&gt;“If my Spring service gets only 10 000 requests a month, do I really need to pay for a min-instance on Cloud Run?”&lt;/p&gt;
-&lt;p&gt;Answer: No. Even if each cold-start lasts 5 s, that’s only &lt;em&gt;125 vCPU-s&lt;/em&gt; and &lt;em&gt;250 GiB-s&lt;/em&gt;, which is well below the free monthly quotas of 180 k vCPU-s and 360 k GiB-s. But latency matters for user-facing APIs: a 3–5 s delay is acceptable for CRON jobs, not for UI interactions. Enter &lt;strong&gt;GraalVM Native Image&lt;/strong&gt;.&lt;/p&gt;
-&lt;h2 id=&#34;spring-boot-3-native-the-easy-path&#34;&gt;Spring Boot 3 Native (the Easy Path)&lt;/h2&gt;
-&lt;p&gt;With Spring Boot 3.4.x and the GraalVM build tools plugin, creating a native image is nearly zero-effort:&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&#34;language-bash&#34;&gt;# build.gradle
-plugins {
-id(&amp;quot;org.springframework.boot&amp;quot;) version &amp;quot;3.4.1&amp;quot;
-id(&amp;quot;org.graalvm.buildtools.native&amp;quot;) version &amp;quot;0.10.2&amp;quot;
-}
-# build and deploy
-./gradlew clean bootBuildImage -PBP_NATIVE_IMAGE=true \
---image-name=gcr.io/$PROJECT/webflux-native
-gcloud run deploy webflux-native \
---image gcr.io/$PROJECT/webflux-native \
---region us-central1 \
---platform managed \
---memory 512Mi \
---min-instances 0 \
---allow-unauthenticated
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;• Cold-start: 40–120 ms (0.25 vCPU)&lt;br /&gt;
-• Memory on Cloud Run: 70–90 MB&lt;br /&gt;
-• Code changes: none—your usual &lt;code&gt;@RestController&lt;/code&gt;, &lt;code&gt;Mono&lt;/code&gt;, &lt;code&gt;Flux&lt;/code&gt;, etc.&lt;/p&gt;
-&lt;p&gt;The Spring Boot plugin runs the Ahead-Of-Time (AOT) engine, generates reflection hints automatically, and hands them to GraalVM. No manual JSON is required.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h2 id=&#34;quarkus-vs-micronaut-vs-spring-boot-native&#34;&gt;Quarkus vs Micronaut vs Spring Boot Native&lt;/h2&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;Framework&lt;/th&gt;
-&lt;th&gt;Native Image Size&lt;/th&gt;
-&lt;th&gt;Cold-start (0.25 vCPU)&lt;/th&gt;
-&lt;th&gt;DI Model&lt;/th&gt;
-&lt;th&gt;Reactive API&lt;/th&gt;
-&lt;th&gt;Migration Effort&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;Spring Boot 3 Native&lt;/td&gt;
-&lt;td&gt;70–85 MB&lt;/td&gt;
-&lt;td&gt;40–120 ms&lt;/td&gt;
-&lt;td&gt;Spring DI&lt;/td&gt;
-&lt;td&gt;Reactor (Mono/Flux)&lt;/td&gt;
-&lt;td&gt;★☆☆☆☆&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;Quarkus 3&lt;/td&gt;
-&lt;td&gt;45–60 MB&lt;/td&gt;
-&lt;td&gt;25–80 ms&lt;/td&gt;
-&lt;td&gt;CDI&lt;/td&gt;
-&lt;td&gt;Mutiny / Vert.x&lt;/td&gt;
-&lt;td&gt;★★★★☆&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;Micronaut 4&lt;/td&gt;
-&lt;td&gt;45–55 MB&lt;/td&gt;
-&lt;td&gt;20–60 ms&lt;/td&gt;
-&lt;td&gt;Compile-time DI&lt;/td&gt;
-&lt;td&gt;Reactor, RxJava&lt;/td&gt;
-&lt;td&gt;★★★☆☆&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;Since my code already uses WebFlux, Spring Boot Native was a five-minute flip. The others are powerful but require annotation and API rewrites.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h2 id=&#34;cost-breakdown&#34;&gt;Cost Breakdown&lt;/h2&gt;
-&lt;p&gt;• Requests: first 2 million/month free (then \$0.40/M)&lt;br /&gt;
-• CPU: first 180 000 vCPU-s/month free&lt;br /&gt;
-• Memory: first 360 000 GiB-s/month free&lt;br /&gt;
-• Idle min-instance: \$0.0000025/vCPU-s + \$0.0000025/GiB-s&lt;br /&gt;
-• Egress: first 1 GB free&lt;/p&gt;
-&lt;p&gt;Example:&lt;br /&gt;
-10 000 requests × 300 ms active ≈ 3 000 s total CPU time → ~63 000 free units → cost = \$0.00.&lt;/p&gt;
-&lt;p&gt;Keeping one min-instance warm (0.25 vCPU / 512 MiB) costs ≈\$3.50/month—still trivial compared to user-facing latency improvements.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h2 id=&#34;custom-domain-binding&#34;&gt;Custom Domain Binding&lt;/h2&gt;
-&lt;p&gt;I bound my service to a custom domain in Cloud Run—a new feature available in the &lt;code&gt;us-central1&lt;/code&gt; region. DNS setup was straightforward, and Cloud Run automatically provisions an SSL certificate.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h2 id=&#34;using-graalvm-for-my-existing-app&#34;&gt;Using GraalVM for My Existing App&lt;/h2&gt;
-&lt;p&gt;I already have a mature Spring WebFlux application, so the GraalVM native-image path is the simplest. I chose GraalVM Community Edition 21:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;Install GraalVM JDK 21 and the &lt;code&gt;native-image&lt;/code&gt; component (or rely on Paketo buildpacks).&lt;br /&gt;&lt;/li&gt;
-&lt;li&gt;Add the &lt;code&gt;org.graalvm.buildtools.native&lt;/code&gt; plugin to &lt;code&gt;build.gradle&lt;/code&gt;.&lt;br /&gt;&lt;/li&gt;
-&lt;li&gt;&lt;p&gt;Run:&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&#34;language-bash&#34;&gt;./gradlew clean bootBuildImage \
--Pprofile=cloudrun \
---no-daemon
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
-&lt;li&gt;&lt;p&gt;Deploy with:&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&#34;language-bash&#34;&gt;gcloud run deploy my-service \
---image gcr.io/$PROJECT/my-service:latest \
---region us-central1 \
---allow-unauthenticated \
---min-instances=0
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h3 id=&#34;hiccup-runtime-hints-for-reflection&#34;&gt;Hiccup: Runtime Hints for Reflection&lt;/h3&gt;
-&lt;p&gt;GraalVM performs aggressive tree-shaking and needs explicit hints for any reflection usage. In my case, I use &lt;code&gt;jjwt&lt;/code&gt; for JWT handling. Without hints, the native binary would fail at runtime, although development mode wouldn’t show errors. I provided a small registrar:&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&#34;language-java&#34;&gt;class JjwtRuntimeHints implements RuntimeHintsRegistrar {
-private static final Class&amp;lt;?&amp;gt;[] JJWT_TYPES = {
-DefaultJwtParser.class,
-DefaultClaimsBuilder.class,
-StandardSecureDigestAlgorithms.class,
-StandardKeyOperations.class,
-SignatureAlgorithm.class,
-StandardEncryptionAlgorithms.class,
-StandardKeyAlgorithms.class,
-StandardCompressionAlgorithms.class,
-KeysBridge.class
-};
-@Override
-public void registerHints(RuntimeHints hints, ClassLoader cl) {
-for (Class&amp;lt;?&amp;gt; type : JJWT_TYPES) {
-hints.reflection().registerType(
-type,
-MemberCategory.INVOKE_PUBLIC_CONSTRUCTORS,
-MemberCategory.INVOKE_PUBLIC_METHODS,
-MemberCategory.DECLARED_FIELDS
-);
-}
-}
-}
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Just enough to satisfy &lt;code&gt;io.jsonwebtoken&lt;/code&gt; internals—they get scanned at native-image build time.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h2 id=&#34;final-artifact-sizes-and-cold-start&#34;&gt;Final Artifact Sizes and Cold-Start&lt;/h2&gt;
-&lt;p&gt;• Docker image: 109 MB raw&lt;br /&gt;
-• Compressed in registry: 76 MB&lt;br /&gt;
-• Cold-start observed: 0.603 ms (including initial PostgreSQL connection to a remote host)&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;//bluepie.in/images/posts/april-2025/artifactory-size.png&#34; alt=&#34;&#34; /&gt;&lt;br /&gt;
-&lt;img src=&#34;//bluepie.in/images/posts/april-2025/startuptime.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h2 id=&#34;ci-cd-github-actions-workflow&#34;&gt;CI/CD: GitHub Actions Workflow&lt;/h2&gt;
-&lt;p&gt;I automated build &amp;amp; deploy with a GitHub workflow on every push to &lt;code&gt;main&lt;/code&gt; branch, it will also work on pull request.&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&#34;language-yaml&#34;&gt;name: Build and Deploy Backend to Cloud Run
-on:
-push:
-branches: [ main ]
-paths:
-- &#39;backend/**&#39;
-- &#39;.github/workflows/backend.yml&#39;
-....
-- name: Authenticate to GCP
-uses: google-github-actions/auth@v2
-with:
-credentials_json: ${{ secrets.GCP_SA_KEY }}
-- name: Activate Service Account
-run: gcloud auth activate-service-account \
---key-file=${{ secrets.GCP_SA_KEY }}
-....
-- name: Set up GraalVM 21
-uses: graalvm/setup-graalvm@v1
-with:
-java-version: &#39;21&#39;
-distribution: &#39;graalvm-community&#39;
-....
-- name: Build Native Image Locally
-working-directory: backend/
-run: |
-./gradlew clean bootBuildImage \
--Pspring.profiles.active=cloudrun \
---imageName &amp;quot;${{ steps.image_details.outputs.path }}:${{ steps.image_details.outputs.version }}&amp;quot;
-- name: Push Versioned Image
-run: docker push &amp;quot;${{ steps.image_details.outputs.path }}:${{ steps.image_details.outputs.version }}&amp;quot;
-- name: Tag &amp;amp; Push Latest
-run: |
-docker tag &amp;quot;${{ steps.image_details.outputs.path }}:${{ steps.image_details.outputs.version }}&amp;quot; \
-&amp;quot;${{ steps.image_details.outputs.path }}:latest&amp;quot;
-docker push &amp;quot;${{ steps.image_details.outputs.path }}:latest&amp;quot;
-- name: Deploy to Cloud Run
-uses: google-github-actions/deploy-cloudrun@v2
-with:
-service: opentasks-service
-region: us-central1
-...
-project_id: ${{ secrets.GCP_PROJECT_ID }}
-env_vars: |
-...
-SPRING_R2DBC_URL=${{ secrets.R2DBC_URL }}
-SPRING_R2DBC_USERNAME=${{ secrets.R2DBC_USERNAME }}
-secrets: |
-...
-SPRING_R2DBC_PASSWORD=db-pass:latest
-flags: |
---memory=512Mi
---min-instances=0
---concurrency=250
-...
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Explanation of key parts:&lt;br /&gt;
-• Triggers on pushes to &lt;code&gt;main&lt;/code&gt; or manual dispatch.&lt;br /&gt;
-• Authenticates with a GCP service account.&lt;br /&gt;
-• Sets up GraalVM 21 community edition.&lt;br /&gt;
-• Build the native image locally via &lt;code&gt;bootBuildImage&lt;/code&gt;.&lt;br /&gt;
-• Pushes both versioned and &lt;code&gt;latest&lt;/code&gt; tags to Artifact Registry.&lt;br /&gt;
-• Deploys to Cloud Run with zero minimum instances, custom environment variables, and resource flags.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h2 id=&#34;conclusion&#34;&gt;Conclusion&lt;/h2&gt;
-&lt;p&gt;By combining Spring Boot 3’s native-image support with GraalVM, I reduced my service’s cold-start time from 15 seconds to under 1 second, fitting in under 100 MB of memory. This lets me use Cloud Run’s free tier without sacrificing user experience.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;a href=&#34;https://docs.spring.io/spring-boot/docs/current/reference/html/native-image.html&#34; rel=&#34;nofollow noreferrer&#34; target=&#34;_blank&#34;&gt;Spring Boot Native Reference Documentation&lt;/a&gt;&lt;br /&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://www.graalvm.org/latest/reference-manual/native-image/&#34; rel=&#34;nofollow noreferrer&#34; target=&#34;_blank&#34;&gt;GraalVM Native Image Guide&lt;/a&gt;&lt;br /&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://cloud.google.com/run/pricing&#34; rel=&#34;nofollow noreferrer&#34; target=&#34;_blank&#34;&gt;Google Cloud Run Free Tier &amp;amp; Pricing&lt;/a&gt;&lt;br /&gt;&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2 id=&#34;personal-update&#34;&gt;Personal update&lt;/h2&gt;
-&lt;p&gt;I’m cutting down things over the past 15 days, focusing on items that I want to pursue. Thinking a lot… almost every day, making it a habit. My mind is too cluttered, and for reasons I’ll share in future posts. Future me… how is it going? Did everything go well? Did you make peace with your choice? When I was in hometown, a friend told his dad what’s going on with me since I seemed off when I visited him. I had a good conversation with him… maybe that is what I needed? He said something that made me think: explore your thoughts with friends/others—don’t keep it a secret. That’s how you get an idea/improve the idea; you will get the push you need. I feel this is true to some extent, but the other is also true. Again, future me, what do you think?&lt;/p&gt;
-&lt;p&gt;In some of my free time, I’ve been playing Ghost of Tsushima. It helps me take my mind off things. The game is beautiful; I’m taking it slow. In more ways, it’s helping me relax and gives me a boost when I want to focus. I’m keeping it under control, though, not treating it like a time sink. When I was younger, I remember I used to lock in and play for days. Heck—the last game I got addicted to was Division 2. I used to plan and play raids with people, but I eventually lost touch with most of the guild members. Thinking back, my first game guild was from a game called Elsword. As everyone was getting busy with life and not logging into the game, we planned to disband the guild and had a last-day party with everyone. I have a video of that on my old hard drive. I was back from class and late to the party, and “Pandemonium,” the guild master, was waiting on me. We had a blast, and it was a nice sunset. Hopefully I can recover it and post it here… I had fond memories of that guild. Coming back to Division 2, I constructed a huge-ass essay on how it’s affecting my life, posted it to the guild and Discord servers, and left the game.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;//bluepie.in/images/posts/april-2025/Ghost-Of-Tsushima-april-2025.mp4&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;When its hard, try foucs on things and writing. Read the book I got, thats all I got now, as im writing now at 2:01am. Its tough, My left eye twitching, everytime during the day when my eye twitch (which ______ said might be because of stressed about thinking about something, but I think it might be because you are going through something), I think you are going through the same stress &amp;amp; punishment but about 1000x more.&lt;/p&gt;</description></item></channel></rss>
